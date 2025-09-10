@@ -1,0 +1,9 @@
+{
+  "name": "Flashcards App",
+  "short_name": "Flashcards",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f0f4f8",
+  "theme_color": "#333",
+  "icons": []
+}

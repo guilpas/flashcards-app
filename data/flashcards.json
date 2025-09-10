@@ -1,0 +1,10 @@
+[
+  {
+    "pergunta": "O que é uma função em JavaScript?",
+    "resposta": "É um bloco de código reutilizável que realiza uma tarefa específica."
+  },
+  {
+    "pergunta": "O que significa 'const'?",
+    "resposta": "Declara uma variável cujo valor não pode ser reatribuído."
+  }
+]
