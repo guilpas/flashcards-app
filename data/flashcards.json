@@ -1,10 +1,282 @@
 [
-  {
-    "pergunta": "O que é uma função em JavaScript?",
-    "resposta": "É um bloco de código reutilizável que realiza uma tarefa específica."
+{
+    "id": 1,
+    "pergunta": "O que é uma razão matemática?",
+    "hint": "comparação entre grandezas",
+    "resposta": "Razão é a relação entre dois valores, expressa como uma divisão entre eles.",
+    "tags": ["Razões", "Fundamentos", "Apostila 1", "Capitulo 1", "Matematica Financeira", "Proporção"]
   },
   {
-    "pergunta": "O que significa 'const'?",
-    "resposta": "Declara uma variável cujo valor não pode ser reatribuído."
+    "id": 2,
+    "pergunta": "Como identificar se duas razões formam uma proporção?",
+    "hint": "produto dos extremos",
+    "resposta": "Duas razões formam uma proporção quando o produto dos extremos é igual ao produto dos meios.",
+    "tags": ["Proporção", "Razões", "Apostila 1", "Capitulo 1", "Fundamentos", "Matematica Financeira"]
+  },
+  {
+    "id": 3,
+    "pergunta": "O que é regra de três simples?",
+    "hint": "duas grandezas",
+    "resposta": "É uma técnica para resolver problemas envolvendo duas grandezas diretamente ou inversamente proporcionais.",
+    "tags": ["Regra de Três", "Proporção", "Apostila 1", "Capitulo 1", "Fundamentos", "Problemas"]
+  },
+  {
+    "id": 4,
+    "pergunta": "Como funciona a regra de três composta?",
+    "hint": "mais de duas grandezas",
+    "resposta": "Relaciona mais de duas grandezas, exigindo análise de causa e consequência para montar a proporção correta.",
+    "tags": ["Regra de Três", "Composta", "Apostila 1", "Capitulo 1", "Fundamentos", "Problemas"]
+  },
+  {
+    "id": 5,
+    "pergunta": "O que é porcentagem?",
+    "hint": "parte de 100",
+    "resposta": "Porcentagem é uma razão centesimal que representa uma parte de 100.",
+    "tags": ["Porcentagem", "Fundamentos", "Apostila 1", "Capitulo 2", "Financeira", "Cálculo"]
+  },
+  {
+    "id": 6,
+    "pergunta": "Qual é o fator de multiplicação para um desconto de 15%?",
+    "hint": "1 - taxa",
+    "resposta": "O fator é 0,85. Para descontos, usamos 1 - taxa percentual.",
+    "tags": ["Porcentagem", "Desconto", "Apostila 1", "Capitulo 2", "Financeira", "Cálculo"]
+  },
+  {
+    "id": 7,
+    "pergunta": "Qual é a fórmula dos juros simples?",
+    "hint": "J = C · i · t",
+    "resposta": "J = C · i · t, onde J é o juro, C o capital, i a taxa e t o tempo.",
+    "tags": ["Juros", "Simples", "Apostila 1", "Capitulo 3", "Financeira", "Fórmulas"]
+  },
+  {
+    "id": 8,
+    "pergunta": "Como calcular o montante em juros simples?",
+    "hint": "M = C + J",
+    "resposta": "O montante é obtido somando o capital ao juro: M = C + J.",
+    "tags": ["Juros", "Simples", "Apostila 1", "Capitulo 3", "Financeira", "Cálculo"]
+  },
+  {
+    "id": 9,
+    "pergunta": "O que diferencia os juros compostos dos simples?",
+    "hint": "juros sobre juros",
+    "resposta": "Nos compostos, os juros são calculados sobre o montante acumulado, gerando crescimento exponencial.",
+    "tags": ["Juros", "Compostos", "Apostila 1", "Capitulo 4", "Financeira", "Fundamentos"]
+  },
+  {
+    "id": 10,
+    "pergunta": "Qual é a fórmula dos juros compostos?",
+    "hint": "M = C · (1 + i)^t",
+    "resposta": "M = C · (1 + i)^t, onde M é o montante, C o capital, i a taxa e t o tempo.",
+    "tags": ["Juros", "Compostos", "Apostila 1", "Capitulo 4", "Financeira", "Fórmulas"]
+  },
+  {
+    "id": 11,
+    "pergunta": "O que é taxa nominal?",
+    "hint": "não usada diretamente",
+    "resposta": "É a taxa anunciada, mas que não considera o período de capitalização. Não é usada diretamente nos cálculos.",
+    "tags": ["Taxas", "Nominal", "Apostila 1", "Capitulo 5", "Financeira", "Fundamentos"]
+  },
+  {
+    "id": 12,
+    "pergunta": "O que são taxas equivalentes?",
+    "hint": "mesmo montante",
+    "resposta": "São taxas que, aplicadas em diferentes períodos, geram o mesmo montante final.",
+    "tags": ["Taxas", "Equivalência", "Apostila 1", "Capitulo 5", "Financeira", "Fundamentos"]
+  },
+  {
+    "id": 13,
+    "pergunta": "O que é taxa real?",
+    "hint": "desconta inflação",
+    "resposta": "É a taxa que representa o ganho efetivo, descontando o efeito da inflação.",
+    "tags": ["Taxas", "Real", "Apostila 1", "Capitulo 5", "Financeira", "Fundamentos"]
+  },
+  {
+    "id": 14,
+    "pergunta": "O que é TIR (Taxa Interna de Retorno)?",
+    "hint": "zera o VPL",
+    "resposta": "É a taxa que torna o Valor Presente Líquido igual a zero, usada para avaliar investimentos.",
+    "tags": ["TIR", "Investimentos", "Apostila 1", "Capitulo 5", "Financeira", "Avaliação"]
+  },
+  {
+    "id": 15,
+    "pergunta": "Como calcular o VPL (Valor Presente Líquido)?",
+    "hint": "fluxo descontado",
+    "resposta": "É a soma dos fluxos de caixa trazidos ao presente, descontados pela taxa mínima de atratividade.",
+    "tags": ["VPL", "Investimentos", "Apostila 1", "Capitulo 5", "Financeira", "Avaliação"]
+  },
+  {
+    "id": 16,
+    "pergunta": "O que é Payback?",
+    "hint": "tempo de retorno",
+    "resposta": "É o tempo necessário para recuperar o investimento inicial, podendo ser simples ou descontado.",
+    "tags": ["Payback", "Investimentos", "Apostila 1", "Capitulo 5", "Financeira", "Avaliação"]
+  },
+  {
+    "id": 17,
+    "pergunta": "O que são capitais equivalentes?",
+    "hint": "mesma data",
+    "resposta": "São valores que, trazidos para uma mesma data, podem ser comparados ou somados.",
+    "tags": ["Capitais", "Equivalência", "Apostila 1", "Capitulo 6", "Financeira", "Fundamentos"]
+  },
+  {
+    "id": 18,
+    "pergunta": "Qual a diferença entre capitalização e descapitalização?",
+    "hint": "futuro vs presente",
+    "resposta": "Capitalização leva valores ao futuro; descapitalização traz valores ao presente.",
+    "tags": ["Capitais", "Fluxo de Caixa", "Apostila 1", "Capitulo 6", "Financeira", "Fundamentos"]
+  },
+  {
+    "id": 19,
+    "pergunta": "O que é desconto comercial?",
+    "hint": "por fora",
+    "resposta": "É calculado sobre o valor nominal, sem considerar o valor presente.",
+    "tags": ["Desconto", "Comercial", "Apostila 1", "Capitulo 7", "Financeira", "Cálculo"]
+  },
+  {
+    "id": 20,
+    "pergunta": "O que é desconto racional?",
+    "hint": "por dentro",
+    "resposta": "É calculado sobre o valor presente, considerando o valor real da operação.",
+    "tags": ["Desconto", "Racional", "Apostila 1", "Capitulo 7", "Financeira", "Cálculo"]
+  },
+ {
+    "id": 21,
+    "pergunta": "Como funciona o sistema SAC?",
+    "hint": "amortização constante",
+    "resposta": "O valor da amortização é fixo, e as parcelas diminuem ao longo do tempo, pois os juros incidem sobre o saldo devedor restante.",
+    "tags": ["Amortização", "SAC", "Apostila 1", "Capitulo 8", "Financeira", "Sistemas"]
+  },
+  {
+    "id": 22,
+    "pergunta": "Como funciona o sistema PRICE?",
+    "hint": "parcelas iguais",
+    "resposta": "As parcelas são fixas, mas a amortização aumenta e os juros diminuem ao longo do tempo.",
+    "tags": ["Amortização", "PRICE", "Apostila 1", "Capitulo 8", "Financeira", "Sistemas"]
+  },
+  {
+    "id": 23,
+    "pergunta": "O que é o sistema SAM?",
+    "hint": "média SAC e PRICE",
+    "resposta": "É um sistema misto que utiliza a média entre os valores das parcelas dos sistemas SAC e PRICE.",
+    "tags": ["Amortização", "SAM", "Apostila 1", "Capitulo 8", "Financeira", "Sistemas"]
+  },
+  {
+    "id": 24,
+    "pergunta": "O que são rendas certas?",
+    "hint": "pagamentos periódicos",
+    "resposta": "São séries de pagamentos periódicos e constantes, como em financiamentos ou aposentadorias.",
+    "tags": ["Rendas", "Financeira", "Apostila 1", "Capitulo 9", "Pagamentos", "Fundamentos"]
+  },
+  {
+    "id": 25,
+    "pergunta": "Qual a diferença entre renda postecipada e antecipada?",
+    "hint": "momento do pagamento",
+    "resposta": "Na postecipada, o pagamento ocorre no final de cada período; na antecipada, ocorre no início.",
+    "tags": ["Rendas", "Postecipada", "Apostila 1", "Capitulo 9", "Financeira", "Fundamentos"]
+  },
+  {
+    "id": 26,
+    "pergunta": "Como calcular o valor presente de uma renda certa?",
+    "hint": "desconto dos fluxos",
+    "resposta": "Aplicamos fórmulas específicas que trazem os pagamentos futuros ao valor presente, considerando a taxa de juros.",
+    "tags": ["Rendas", "Valor Presente", "Apostila 1", "Capitulo 9", "Financeira", "Cálculo"]
+  },
+  {
+    "id": 27,
+    "pergunta": "O que é uma sucessão numérica?",
+    "hint": "sequência lógica",
+    "resposta": "É uma sequência de números organizada segundo uma regra ou padrão específico.",
+    "tags": ["Sequencias", "Sucessão", "Apostila 1", "Capitulo 10", "Matematica Financeira", "Fundamentos"]
+  },
+  {
+    "id": 28,
+    "pergunta": "Como identificar uma progressão aritmética (PA)?",
+    "hint": "diferença constante",
+    "resposta": "Cada termo é obtido somando uma constante ao termo anterior, chamada de razão.",
+    "tags": ["Sequencias", "PA", "Apostila 1", "Capitulo 10", "Matematica Financeira", "Fundamentos"]
+  },
+  {
+    "id": 29,
+    "pergunta": "Como identificar uma progressão geométrica (PG)?",
+    "hint": "multiplicação constante",
+    "resposta": "Cada termo é obtido multiplicando o anterior por uma constante, chamada de razão.",
+    "tags": ["Sequencias", "PG", "Apostila 1", "Capitulo 10", "Matematica Financeira", "Fundamentos"]
+  },
+  {
+    "id": 30,
+    "pergunta": "Qual é a fórmula do n-ésimo termo de uma PA?",
+    "hint": "an = a1 + (n - 1) · r",
+    "resposta": "an = a1 + (n - 1) · r, onde a1 é o primeiro termo, n é a posição e r é a razão.",
+    "tags": ["Sequencias", "PA", "Apostila 1", "Capitulo 10", "Matematica Financeira", "Fórmulas"]
+  },
+  {
+    "id": 31,
+    "pergunta": "Qual é a taxa anual equivalente a uma taxa mensal de 2%?",
+    "hint": "equivalência composta",
+    "resposta": "A taxa anual equivalente é aproximadamente 26,82%, calculada por (1 + 0,02)^12 - 1.",
+    "tags": ["Taxas", "Equivalência", "Apostila 1", "Capitulo 5", "Conversão", "Financeira"]
+  },
+  {
+    "id": 32,
+    "pergunta": "Qual fórmula usamos para converter taxa anual em taxa mensal?",
+    "hint": "radiciação",
+    "resposta": "Usamos (1 + i_anual)^(1/12) - 1 para obter a taxa mensal equivalente.",
+    "tags": ["Taxas", "Conversão", "Apostila 1", "Capitulo 5", "Financeira", "Fórmulas"]
+  },
+  {
+    "id": 33,
+    "pergunta": "Em um fluxo de caixa, o que representa o valor negativo?",
+    "hint": "saída de capital",
+    "resposta": "Representa uma saída de dinheiro, como um investimento ou pagamento.",
+    "tags": ["Fluxo de Caixa", "Investimentos", "Apostila 1", "Capitulo 6", "Financeira", "Fundamentos"]
+  },
+  {
+    "id": 34,
+    "pergunta": "Qual é o valor presente de R$ 1.000,00 daqui a 2 anos com taxa de 10% ao ano?",
+    "hint": "desconto composto",
+    "resposta": "O valor presente é R$ 826,45, calculado por 1000 / (1 + 0,10)^2.",
+    "tags": ["Valor Presente", "Desconto", "Apostila 1", "Capitulo 6", "Financeira", "Cálculo"]
+  },
+  {
+    "id": 35,
+    "pergunta": "Qual é a vantagem do sistema PRICE para o consumidor?",
+    "hint": "parcelas iguais",
+    "resposta": "Facilidade de planejamento financeiro, pois as parcelas são fixas ao longo do tempo.",
+    "tags": ["Amortização", "PRICE", "Apostila 1", "Capitulo 8", "Financeira", "Planejamento"]
+  },
+  {
+    "id": 36,
+    "pergunta": "Qual fórmula usamos para calcular o montante de uma renda postecipada?",
+    "hint": "soma de parcelas futuras",
+    "resposta": "Usamos M = R × [(1 + i)^n - 1] / i, onde R é o valor da parcela, i a taxa e n o número de períodos.",
+    "tags": ["Rendas", "Postecipada", "Apostila 1", "Capitulo 9", "Financeira", "Fórmulas"]
+  },
+  {
+    "id": 37,
+    "pergunta": "Qual é a razão de uma PG onde o segundo termo é 6 e o primeiro é 3?",
+    "hint": "divisão entre termos",
+    "resposta": "A razão é 2, pois 6 ÷ 3 = 2.",
+    "tags": ["Sequencias", "PG", "Apostila 1", "Capitulo 10", "Matematica Financeira", "Cálculo"]
+  },
+  {
+    "id": 38,
+    "pergunta": "Em uma PA com a1 = 5 e r = 3, qual é o 6º termo?",
+    "hint": "an = a1 + (n - 1) · r",
+    "resposta": "O 6º termo é 20, pois an = 5 + (6 - 1) × 3 = 20.",
+    "tags": ["Sequencias", "PA", "Apostila 1", "Capitulo 10", "Matematica Financeira", "Cálculo"]
+  },
+  {
+    "id": 39,
+    "pergunta": "Qual é o VPL de um projeto com investimento inicial de R$ 1.000,00 e retorno de R$ 400,00 por ano durante 3 anos, com taxa de 10%?",
+    "hint": "soma dos valores presentes",
+    "resposta": "O VPL é aproximadamente R$ 38,45, calculado somando os valores presentes dos fluxos e subtraindo o investimento.",
+    "tags": ["VPL", "Investimentos", "Apostila 1", "Capitulo 5", "Financeira", "Avaliação"]
+  },
+  {
+    "id": 40,
+    "pergunta": "Qual é o tempo necessário para dobrar um capital a juros compostos de 7% ao ano?",
+    "hint": "regra do 72",
+    "resposta": "Aproximadamente 10,29 anos, usando a fórmula t = ln(2) / ln(1 + 0,07).",
+    "tags": ["Juros", "Compostos", "Apostila 1", "Capitulo 4", "Financeira", "Cálculo"]
   }
 ]
